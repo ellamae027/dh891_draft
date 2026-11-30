@@ -18,14 +18,14 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: The New Life Movement
+title: Literally and Actually: The Psychiana Movement
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: The Digital Collection of the New Thought Movement
+tagline: The Digital Collection of the Psychiana Movement
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "The New Thought movement, founded by Phineas Quimby, emerged in the 19th century in the United States. At its core, the movement emphasised the power of thought in shaping reality. This digital collection presents a small section of the material history of the New Thought movement."
+description: "The Psychiana Movement was founded in the early 20th Century by Frank Robinson in Moscow, Idaho. Its message of postive thought and inner spirituality delivered through bold advertisements and monetized spirital lessons became an international phenomenon. This digital collection represents a small section of the material and archival history of this fascinating movement."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
-keywords: spirituality; history; United States; philospohy; metaphysics; ethos; transcendentalism; religion; healing; nature
+keywords: spirituality; history; United States; philospohy; metaphysics; ethos; transcendentalism; religion; healing; nature; new thought; self-help; positivity; psychiana
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: CollectionBuilder
 
