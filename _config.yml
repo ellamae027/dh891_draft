@@ -18,14 +18,14 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: New Thought, New Life
+title: The New Life Movement
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: The Digital Collection of the Blah Blah
+tagline: The Digital Collection of the New Thought Movement
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-CSV is a template for creating digital collection exhibits using static web technology."
+description: "The New Thought movement, founded by Phineas Quimby, emerged in the 19th century in the United States. At its core, the movement emphasised the power of thought in shaping reality. This digital collection presents a small section of the material history of the New Thought movement."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
-keywords: idaho; history; inland northwest
+keywords: spirituality; history; United States; philospohy; metaphysics; ethos; transcendentalism; religion; healing; nature
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: CollectionBuilder
 
